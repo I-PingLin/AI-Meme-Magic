@@ -1,0 +1,5 @@
+{
+  "name": "AI Meme Magic",
+  "description": "An AI-powered meme generator. Upload an image or select a template, and let AI suggest funny captions. Click a caption to instantly overlay it on your image and create the perfect meme.",
+  "requestFramePermissions": []
+}
